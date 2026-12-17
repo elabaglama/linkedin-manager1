@@ -1,1 +1,3 @@
-# linkedin-manager1
+# Research outputs
+
+Dated research runs land here.
